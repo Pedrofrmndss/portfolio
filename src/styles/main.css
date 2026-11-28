@@ -798,7 +798,7 @@ mark {
   object-fit: cover;
   /* Photo en portrait, avec du fond au-dessus de la tête pour ne pas zoomer sur le visage */
   object-position: 50% 50%;
-  scale: 1.14;
+  scale: 1.05;
   /* En noir et blanc, puis en couleurs quand on arrive sur la section (classe is-color, voir home.ts) */
   filter: grayscale(1);
   transition: filter 1.4s var(--out);

@@ -108,8 +108,8 @@ if (!reducedMotion()) {
   });
   gsap.fromTo(
     '.portrait__frame img',
-    { yPercent: -6 },
-    { yPercent: 6, ease: 'none', scrollTrigger: { trigger: '.portrait', start: 'top bottom', end: 'bottom top', scrub: true } },
+    { yPercent: -2 },
+    { yPercent: 2, ease: 'none', scrollTrigger: { trigger: '.portrait', start: 'top bottom', end: 'bottom top', scrub: true } },
   );
 }
 
