@@ -796,7 +796,7 @@ mark {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  /* Photo en portrait, avec du fond au-dessus de la tête pour ne pas zoomer sur le visage */
+  /* Photo déjà recadrée au format du cadre (4:5) */
   object-position: 50% 50%;
   scale: 1.05;
   /* En noir et blanc, puis en couleurs quand on arrive sur la section (classe is-color, voir home.ts) */
