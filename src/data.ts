@@ -1077,7 +1077,7 @@ const skillsFr: SkillGroup[] = [
     title: 'Outils',
     use: 'pour travailler proprement',
     note: 'git commit -m "ça marche ?"',
-    items: [{ name: 'Git' }, { name: 'GitHub' }, { name: 'VS Code' }, { name: 'Vite' }, { name: 'Unity' }, { name: 'Arduino' }, { name: 'Figma' }],
+    items: [{ name: 'Git' }, { name: 'GitHub' }, { name: 'VS Code' }, { name: 'Vite' }, { name: 'Unity' }, { name: 'Arduino' }, { name: 'Linux' }, { name: 'Figma' }],
   },
 ];
 

@@ -21,6 +21,7 @@ import vscode from 'devicon/icons/vscode/vscode-original.svg?url';
 import unity from 'devicon/icons/unity/unity-original.svg?url';
 import python from 'devicon/icons/python/python-original.svg?url';
 import arduino from 'devicon/icons/arduino/arduino-original.svg?url';
+import linux from 'devicon/icons/linux/linux-original.svg?url';
 
 const img = (src: string) => `<img src="${src}" alt="" loading="lazy" decoding="async" />`;
 const LOGOS: Record<string, string> = {
@@ -42,6 +43,7 @@ const LOGOS: Record<string, string> = {
   Unity: img(unity),
   Python: img(python),
   Arduino: img(arduino),
+  Linux: img(linux),
 };
 
 // Pas de logo libre pour certains outils : un monogramme sobre aux couleurs du site.
